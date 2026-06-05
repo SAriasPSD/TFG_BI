@@ -1,0 +1,121 @@
+id_cliente,nombre,ciudad,pais,segmento,fecha_alta
+1,Proyectos Navarro S.L.,Madrid,España,Instalador,2023-12-04
+2,Proyectos Caballero S.L.,Madrid,España,Instalador,2021-04-08
+3,Industrial Crespo S.L.,Madrid,España,Instalador,2024-09-14
+4,Montajes Montero S.L.,Torrejón de Ardoz,España,Constructora,2021-03-23
+5,Obras y Servicios Soto S.L.,Getafe,España,Instalador,2025-02-03
+6,Obras y Servicios Romero S.L.,Móstoles,España,Instalador,2023-01-24
+7,Mantenimiento Integral Caballero S.L.,Madrid,España,Mantenimiento,2022-05-27
+8,Proyectos Reyes S.L.,Pinto,España,Instalador,2022-02-02
+9,Proyectos Rubio S.L.,Majadahonda,España,Mantenimiento,2025-02-13
+10,Reformas Lozano S.L.,San Fernando de Henares,España,Instalador,2023-04-22
+11,Reformas Sánchez S.L.,Parla,España,Instalador,2025-03-15
+12,Obras y Servicios Núñez S.L.,Alcobendas,España,Constructora,2024-11-11
+13,Instalaciones Rubio S.L.,Rivas-Vaciamadrid,España,Constructora,2024-02-07
+14,Técnica Méndez S.L.,Coslada,España,Instalador,2025-11-15
+15,Servicios Eléctricos Sanz S.L.,Coslada,España,Constructora,2024-12-19
+16,Obras y Servicios Vidal S.L.,Leganés,España,Instalador,2025-09-16
+17,Electricidad Rodríguez S.L.,Arganda del Rey,España,Instalador,2022-11-14
+18,Técnica Sánchez S.L.,Leganés,España,Instalador,2024-05-18
+19,Instalaciones Navarro S.L.,Pozuelo de Alarcón,España,Instalador,2023-11-11
+20,Electricidad Ibáñez S.L.,Alcorcón,España,Instalador,2025-12-09
+21,Industrial Iglesias S.L.,Fuenlabrada,España,Instalador,2024-11-17
+22,Técnica Castillo S.L.,Coslada,España,Constructora,2024-09-01
+23,Técnica Méndez S.L.,Fuenlabrada,España,Instalador,2023-05-08
+24,Instalaciones Marín S.L.,Pinto,España,Mantenimiento,2022-08-27
+25,Electricidad Caballero S.L.,Majadahonda,España,Instalador,2024-09-06
+26,Reformas Aguilar S.L.,Pinto,España,Instalador,2023-09-25
+27,Sistemas Castillo S.L.,Pozuelo de Alarcón,España,Instalador,2024-06-15
+28,Industrial Montero S.L.,Madrid,España,Instalador,2023-10-18
+29,Montajes Vidal S.L.,Alcalá de Henares,España,Instalador,2024-04-03
+30,Instalaciones Soto S.L.,Madrid,España,Instalador,2024-04-18
+31,Servicios Eléctricos Ramos S.L.,Torrejón de Ardoz,España,Instalador,2024-07-07
+32,Electricidad Romero S.L.,San Fernando de Henares,España,Instalador,2024-12-02
+33,Proyectos Romero S.L.,Madrid,España,Constructora,2025-02-08
+34,Montajes Castillo S.L.,Fuenlabrada,España,Instalador,2022-08-08
+35,Electricidad Montero S.L.,Rivas-Vaciamadrid,España,Mantenimiento,2022-11-18
+36,Instalaciones Pérez S.L.,Valdemoro,España,Constructora,2022-08-16
+37,Montajes Carrasco S.L.,Pinto,España,Instalador,2021-07-09
+38,Mantenimiento Integral Ibáñez S.L.,Leganés,España,Mantenimiento,2025-09-22
+39,Sistemas Calvo S.L.,Coslada,España,Instalador,2025-10-24
+40,Industrial Rodríguez S.L.,Las Rozas,España,Instalador,2024-09-28
+41,Industrial Vázquez S.L.,Madrid,España,Instalador,2025-02-20
+42,Electricidad Marín S.L.,Leganés,España,Mantenimiento,2024-10-20
+43,Instalaciones Reyes S.L.,Madrid,España,Constructora,2024-06-09
+44,Montajes Méndez S.L.,Alcalá de Henares,España,Instalador,2024-05-15
+45,Construcciones Sánchez S.L.,Madrid,España,Constructora,2024-02-03
+46,Industrial Ortega S.L.,Fuenlabrada,España,Instalador,2023-02-08
+47,Electro Morata Instalaciones S.L.,Madrid,España,Constructora,2023-04-12
+48,Proyectos Aguilar S.L.,Madrid,España,Constructora,2023-11-04
+49,Servicios Eléctricos Sanz S.L.,Madrid,España,Instalador,2024-05-10
+50,Técnica Ortega S.L.,Las Rozas,España,Instalador,2024-05-17
+51,Mantenimiento Integral Sanz S.L.,Valdemoro,España,Constructora,2022-07-27
+52,Reformas Martínez S.L.,Madrid,España,Constructora,2024-05-06
+53,Sistemas Montero S.L.,Torrejón de Ardoz,España,Instalador,2021-02-23
+54,Servicios Eléctricos Caballero S.L.,Madrid,España,Instalador,2024-07-05
+55,Instalaciones Pascual S.L.,Móstoles,España,Mantenimiento,2025-01-12
+56,Montajes Marín S.L.,San Fernando de Henares,España,Instalador,2024-07-20
+57,Sistemas Gil S.L.,Valdemoro,España,Instalador,2022-03-14
+58,Instalaciones Iglesias S.L.,Las Rozas,España,Instalador,2025-11-28
+59,Sistemas Marín S.L.,Alcalá de Henares,España,Constructora,2022-01-28
+60,Mantenimiento Integral Rubio S.L.,Coslada,España,Mantenimiento,2023-04-08
+61,Instalaciones Castillo S.L.,Leganés,España,Instalador,2021-05-12
+62,Proyectos Bravo S.L.,Leganés,España,Mantenimiento,2024-01-04
+63,Reformas Iglesias S.L.,Torrejón de Ardoz,España,Mantenimiento,2021-10-14
+64,Construcciones Méndez S.L.,Alcorcón,España,Mantenimiento,2022-10-07
+65,Reformas Martínez S.L.,Pozuelo de Alarcón,España,Instalador,2025-09-22
+66,Sistemas Castillo S.L.,Móstoles,España,Instalador,2024-06-20
+67,Construcciones Navarro S.L.,Las Rozas,España,Instalador,2023-07-11
+68,Obras y Servicios Ibáñez S.L.,Torrejón de Ardoz,España,Instalador,2024-07-22
+69,Sistemas Iglesias S.L.,Parla,España,Instalador,2024-01-10
+70,Reformas Ortega S.L.,Leganés,España,Instalador,2024-08-15
+71,Mantenimiento Integral Ortega S.L.,Fuenlabrada,España,Constructora,2025-12-06
+72,Proyectos Pérez S.L.,Getafe,España,Constructora,2024-02-27
+73,Montajes Pascual S.L.,Alcalá de Henares,España,Instalador,2021-04-16
+74,Técnica Sánchez S.L.,Alcorcón,España,Mantenimiento,2024-12-23
+75,Obras y Servicios Calvo S.L.,Leganés,España,Instalador,2024-02-25
+76,Obras y Servicios Rubio S.L.,Coslada,España,Mantenimiento,2024-01-18
+77,Montajes Navarro S.L.,Alcorcón,España,Constructora,2024-09-20
+78,Construcciones Montero S.L.,Parla,España,Constructora,2024-09-15
+79,Servicios Eléctricos Santos S.L.,Alcorcón,España,Constructora,2025-05-25
+80,Industrial Calvo S.L.,Parla,España,Instalador,2022-05-08
+81,Reformas Soto S.L.,Getafe,España,Instalador,2022-04-13
+82,Sistemas Gil S.L.,Pozuelo de Alarcón,España,Instalador,2024-09-15
+83,Obras y Servicios Rodríguez S.L.,Coslada,España,Instalador,2025-10-23
+84,Instalaciones Ramos S.L.,Leganés,España,Instalador,2023-07-28
+85,Obras y Servicios Caballero S.L.,Las Rozas,España,Instalador,2024-04-16
+86,Montajes Núñez S.L.,Alcorcón,España,Instalador,2023-11-26
+87,Obras y Servicios Vázquez S.L.,Arganda del Rey,España,Mantenimiento,2025-09-01
+88,Obras y Servicios Vidal S.L.,Torrejón de Ardoz,España,Instalador,2024-03-28
+89,Mantenimiento Integral Iglesias S.L.,Madrid,España,Instalador,2023-06-11
+90,Obras y Servicios Núñez S.L.,Las Rozas,España,Constructora,2023-02-16
+91,Instalaciones Caballero S.L.,Madrid,España,Mantenimiento,2023-02-25
+92,Proyectos Martínez S.L.,Las Rozas,España,Mantenimiento,2022-01-20
+93,Servicios Eléctricos Marín S.L.,Madrid,España,Constructora,2024-04-15
+94,Sistemas Sanz S.L.,Majadahonda,España,Instalador,2024-12-23
+95,Electricidad Vázquez S.L.,San Sebastián de los Reyes,España,Instalador,2021-05-19
+96,Proyectos Fuentes S.L.,Leganés,España,Constructora,2022-12-27
+97,Proyectos Marín S.L.,Madrid,España,Constructora,2025-10-26
+98,Electricidad Ramos S.L.,Majadahonda,España,Instalador,2024-06-03
+99,Industrial Soto S.L.,Madrid,España,Instalador,2024-07-12
+100,Proyectos Lozano S.L.,Pozuelo de Alarcón,España,Instalador,2025-11-09
+101,Técnica Caballero S.L.,Majadahonda,España,Instalador,2025-10-09
+102,Construcciones Marín S.L.,Rivas-Vaciamadrid,España,Instalador,2025-04-25
+103,Mantenimiento Integral Ramos S.L.,Parla,España,Instalador,2021-06-06
+104,Mantenimiento Integral Ortega S.L.,Móstoles,España,Instalador,2023-10-23
+105,Reformas Gallego S.L.,Madrid,España,Mantenimiento,2022-12-14
+106,Mantenimiento Integral Gallego S.L.,Majadahonda,España,Constructora,2024-08-15
+107,Instalaciones Pérez S.L.,Getafe,España,Instalador,2023-11-19
+108,Construcciones Santos S.L.,Torrejón de Ardoz,España,Instalador,2025-09-11
+109,Construcciones Lozano S.L.,Getafe,España,Instalador,2022-04-11
+110,Electricidad Caballero S.L.,San Sebastián de los Reyes,España,Constructora,2022-12-16
+111,Reformas Vidal S.L.,Alcobendas,España,Instalador,2023-02-27
+112,Montajes Ibáñez S.L.,Alcalá de Henares,España,Instalador,2021-09-05
+113,Reformas Martínez S.L.,Alcobendas,España,Instalador,2024-03-21
+114,Mantenimiento Integral Romero S.L.,Pinto,España,Instalador,2024-08-11
+115,Servicios Eléctricos Rodríguez S.L.,Alcalá de Henares,España,Mantenimiento,2022-02-13
+116,Mantenimiento Integral Sánchez S.L.,Torrejón de Ardoz,España,Constructora,2022-10-10
+117,Electricidad Marín S.L.,Madrid,España,Constructora,2024-10-08
+118,Industrial Fuentes S.L.,Alcorcón,España,Instalador,2025-07-10
+119,Técnica Reyes S.L.,Madrid,España,Mantenimiento,2022-04-21
+120,Montajes Sanz S.L.,San Fernando de Henares,España,Instalador,2022-02-06

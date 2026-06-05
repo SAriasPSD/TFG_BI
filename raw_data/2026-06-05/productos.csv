@@ -1,0 +1,201 @@
+id_producto,nombre_producto,categoria,precio_base,coste
+1,"Cable RV-K 0,6/1kV 3x1,5mm² (m)",Cable,0.85,0.55
+2,"Cable RV-K 0,6/1kV 3x2,5mm² (m)",Cable,1.2,0.78
+3,"Cable RV-K 0,6/1kV 5x6mm² (m)",Cable,4.4,2.85
+4,"Cable libre halógenos H07Z1 1,5mm² (m)",Cable,0.42,0.27
+5,"Cable libre halógenos H07Z1 2,5mm² (m)",Cable,0.65,0.42
+6,Cable libre halógenos H07Z1 4mm² (m),Cable,1.05,0.68
+7,Cable apantallado RZ1-K 4x10mm² (m),Cable,6.9,4.5
+8,"Cable telefonía paralelo 2x0,5 (m)",Cable,0.28,0.18
+9,"Manguera plana 3G2,5 (m)",Cable,1.85,1.2
+10,"Cable bus KNX 2x2x0,8 (m)",Cable,1.42,0.92
+11,"Cable RV-K 0,6/1kV 3x1,5mm² (m) (caja 10 ud)",Cable,7.22,0.36
+12,"Cable RV-K 0,6/1kV 3x1,5mm² (m) (pack pro)",Cable,0.98,0.61
+13,"Cable RV-K 0,6/1kV 3x1,5mm² (m) (gama ECO)",Cable,0.66,0.43
+14,"Cable RV-K 0,6/1kV 3x1,5mm² (m) (gama PRO)",Cable,1.23,0.66
+15,"Cable RV-K 0,6/1kV 3x2,5mm² (m) (caja 10 ud)",Cable,10.2,0.51
+16,"Cable RV-K 0,6/1kV 3x2,5mm² (m) (pack pro)",Cable,1.38,0.86
+17,"Cable RV-K 0,6/1kV 3x2,5mm² (m) (gama ECO)",Cable,0.94,0.61
+18,"Cable RV-K 0,6/1kV 3x2,5mm² (m) (gama PRO)",Cable,1.74,0.94
+19,"Cable RV-K 0,6/1kV 5x6mm² (m) (caja 10 ud)",Cable,37.4,1.85
+20,"Cable RV-K 0,6/1kV 5x6mm² (m) (pack pro)",Cable,5.06,3.14
+21,"Cable RV-K 0,6/1kV 5x6mm² (m) (gama ECO)",Cable,3.43,2.22
+22,"Cable RV-K 0,6/1kV 5x6mm² (m) (gama PRO)",Cable,6.38,3.42
+23,"Cable libre halógenos H07Z1 1,5mm² (m) (caja 10 ud)",Cable,3.57,0.18
+24,"Cable libre halógenos H07Z1 1,5mm² (m) (pack pro)",Cable,0.48,0.3
+25,"Cable libre halógenos H07Z1 1,5mm² (m) (gama ECO)",Cable,0.33,0.21
+26,"Cable libre halógenos H07Z1 1,5mm² (m) (gama PRO)",Cable,0.61,0.32
+27,"Cable libre halógenos H07Z1 2,5mm² (m) (caja 10 ud)",Cable,5.53,0.27
+28,"Cable libre halógenos H07Z1 2,5mm² (m) (pack pro)",Cable,0.75,0.46
+29,"Cable libre halógenos H07Z1 2,5mm² (m) (gama ECO)",Cable,0.51,0.33
+30,"Cable libre halógenos H07Z1 2,5mm² (m) (gama PRO)",Cable,0.94,0.5
+31,Cable libre halógenos H07Z1 4mm² (m) (caja 10 ud),Cable,8.93,0.44
+32,Cable libre halógenos H07Z1 4mm² (m) (pack pro),Cable,1.21,0.75
+33,Cable libre halógenos H07Z1 4mm² (m) (gama ECO),Cable,0.82,0.53
+34,Cable libre halógenos H07Z1 4mm² (m) (gama PRO),Cable,1.52,0.82
+35,Cable apantallado RZ1-K 4x10mm² (m) (caja 10 ud),Cable,58.65,2.93
+36,Cable apantallado RZ1-K 4x10mm² (m) (pack pro),Cable,7.93,4.95
+37,Cable apantallado RZ1-K 4x10mm² (m) (gama ECO),Cable,5.38,3.51
+38,Cable apantallado RZ1-K 4x10mm² (m) (gama PRO),Cable,10.01,5.4
+39,"Cable telefonía paralelo 2x0,5 (m) (caja 10 ud)",Cable,2.38,0.12
+40,"Cable telefonía paralelo 2x0,5 (m) (pack pro)",Cable,0.32,0.2
+41,"Cable telefonía paralelo 2x0,5 (m) (gama ECO)",Cable,0.22,0.14
+42,"Cable telefonía paralelo 2x0,5 (m) (gama PRO)",Cable,0.41,0.22
+43,"Manguera plana 3G2,5 (m) (caja 10 ud)",Cable,15.73,0.78
+44,"Manguera plana 3G2,5 (m) (pack pro)",Cable,2.13,1.32
+45,"Manguera plana 3G2,5 (m) (gama ECO)",Cable,1.44,0.94
+46,"Manguera plana 3G2,5 (m) (gama PRO)",Cable,2.68,1.44
+47,"Cable bus KNX 2x2x0,8 (m) (caja 10 ud)",Cable,12.07,0.6
+48,"Cable bus KNX 2x2x0,8 (m) (pack pro)",Cable,1.63,1.01
+49,"Cable bus KNX 2x2x0,8 (m) (gama ECO)",Cable,1.11,0.72
+50,"Cable bus KNX 2x2x0,8 (m) (gama PRO)",Cable,2.06,1.1
+51,Interruptor unipolar serie estándar blanco,Mecanismos,3.8,2.3
+52,Conmutador serie estándar blanco,Mecanismos,4.2,2.55
+53,Cruzamiento serie estándar blanco,Mecanismos,6.9,4.1
+54,Base schuko 16A serie estándar,Mecanismos,4.4,2.65
+55,Base schuko 16A serie premium aluminio,Mecanismos,11.5,7.2
+56,Pulsador timbre con luminoso,Mecanismos,5.6,3.4
+57,Marco 1 elemento blanco,Mecanismos,1.2,0.65
+58,Marco 2 elementos blanco,Mecanismos,1.85,1.05
+59,Marco 3 elementos premium,Mecanismos,6.4,3.8
+60,Toma RJ45 cat6 serie estándar,Mecanismos,8.9,5.4
+61,Regulador electrónico 40-300W,Mecanismos,22.5,13.8
+62,Detector presencia techo 360°,Mecanismos,36.0,22.5
+63,Interruptor unipolar serie estándar blanco (caja 10 ud),Mecanismos,32.3,1.49
+64,Interruptor unipolar serie estándar blanco (pack pro),Mecanismos,4.37,2.53
+65,Interruptor unipolar serie estándar blanco (gama ECO),Mecanismos,2.96,1.79
+66,Interruptor unipolar serie estándar blanco (gama PRO),Mecanismos,5.51,2.76
+67,Conmutador serie estándar blanco (caja 10 ud),Mecanismos,35.7,1.66
+68,Conmutador serie estándar blanco (pack pro),Mecanismos,4.83,2.81
+69,Conmutador serie estándar blanco (gama ECO),Mecanismos,3.28,1.99
+70,Conmutador serie estándar blanco (gama PRO),Mecanismos,6.09,3.06
+71,Cruzamiento serie estándar blanco (caja 10 ud),Mecanismos,58.65,2.67
+72,Cruzamiento serie estándar blanco (pack pro),Mecanismos,7.93,4.51
+73,Cruzamiento serie estándar blanco (gama ECO),Mecanismos,5.38,3.2
+74,Cruzamiento serie estándar blanco (gama PRO),Mecanismos,10.01,4.92
+75,Base schuko 16A serie estándar (caja 10 ud),Mecanismos,37.4,1.72
+76,Base schuko 16A serie estándar (pack pro),Mecanismos,5.06,2.92
+77,Base schuko 16A serie estándar (gama ECO),Mecanismos,3.43,2.07
+78,Base schuko 16A serie estándar (gama PRO),Mecanismos,6.38,3.18
+79,Base schuko 16A serie premium aluminio (caja 10 ud),Mecanismos,97.75,4.68
+80,Base schuko 16A serie premium aluminio (pack pro),Mecanismos,13.22,7.92
+81,Base schuko 16A serie premium aluminio (gama ECO),Mecanismos,8.97,5.62
+82,Base schuko 16A serie premium aluminio (gama PRO),Mecanismos,16.68,8.64
+83,Pulsador timbre con luminoso (caja 10 ud),Mecanismos,47.6,2.21
+84,Pulsador timbre con luminoso (pack pro),Mecanismos,6.44,3.74
+85,Pulsador timbre con luminoso (gama ECO),Mecanismos,4.37,2.65
+86,Pulsador timbre con luminoso (gama PRO),Mecanismos,8.12,4.08
+87,Marco 1 elemento blanco (caja 10 ud),Mecanismos,10.2,0.42
+88,Marco 1 elemento blanco (pack pro),Mecanismos,1.38,0.72
+89,Marco 1 elemento blanco (gama ECO),Mecanismos,0.94,0.51
+90,Marco 1 elemento blanco (gama PRO),Mecanismos,1.74,0.78
+91,Marco 2 elementos blanco (caja 10 ud),Mecanismos,15.73,0.68
+92,Marco 2 elementos blanco (pack pro),Mecanismos,2.13,1.16
+93,Marco 2 elementos blanco (gama ECO),Mecanismos,1.44,0.82
+94,Marco 2 elementos blanco (gama PRO),Mecanismos,2.68,1.26
+95,Marco 3 elementos premium (caja 10 ud),Mecanismos,54.4,2.47
+96,Marco 3 elementos premium (pack pro),Mecanismos,7.36,4.18
+97,Marco 3 elementos premium (gama ECO),Mecanismos,4.99,2.96
+98,Marco 3 elementos premium (gama PRO),Mecanismos,9.28,4.56
+99,Toma RJ45 cat6 serie estándar (caja 10 ud),Mecanismos,75.65,3.51
+100,Toma RJ45 cat6 serie estándar (pack pro),Mecanismos,10.23,5.94
+101,Toma RJ45 cat6 serie estándar (gama ECO),Mecanismos,6.94,4.21
+102,Toma RJ45 cat6 serie estándar (gama PRO),Mecanismos,12.9,6.48
+103,Regulador electrónico 40-300W (caja 10 ud),Mecanismos,191.25,8.97
+104,Regulador electrónico 40-300W (pack pro),Mecanismos,25.87,15.18
+105,Regulador electrónico 40-300W (gama ECO),Mecanismos,17.55,10.76
+106,Regulador electrónico 40-300W (gama PRO),Mecanismos,32.62,16.56
+107,Detector presencia techo 360° (caja 10 ud),Mecanismos,306.0,14.62
+108,Detector presencia techo 360° (pack pro),Mecanismos,41.4,24.75
+109,Detector presencia techo 360° (gama ECO),Mecanismos,28.08,17.55
+110,Detector presencia techo 360° (gama PRO),Mecanismos,52.2,27.0
+111,Downlight LED 18W 4000K empotrar,Iluminación,14.2,8.4
+112,Panel LED 60x60 36W 4000K,Iluminación,28.4,17.2
+113,Lámpara LED E27 9W 3000K,Iluminación,4.5,2.5
+114,Lámpara LED GU10 7W 4000K,Iluminación,4.95,2.8
+115,Tubo LED T8 18W 1200mm 4000K,Iluminación,7.8,4.5
+116,Pantalla estanca LED 2x18W IP65,Iluminación,32.0,19.5
+117,Foco proyector LED 50W exterior,Iluminación,38.5,23.0
+118,Tira LED 5m IP20 4000K + transformador,Iluminación,18.4,10.8
+119,Aplique pared exterior LED 12W IP54,Iluminación,26.0,15.5
+120,Driver LED 24V 60W regulable,Iluminación,22.0,13.5
+121,Downlight LED 18W 4000K empotrar (caja 10 ud),Iluminación,120.7,5.46
+122,Downlight LED 18W 4000K empotrar (pack pro),Iluminación,16.33,9.24
+123,Downlight LED 18W 4000K empotrar (gama ECO),Iluminación,11.08,6.55
+124,Downlight LED 18W 4000K empotrar (gama PRO),Iluminación,20.59,10.08
+125,Panel LED 60x60 36W 4000K (caja 10 ud),Iluminación,241.4,11.18
+126,Panel LED 60x60 36W 4000K (pack pro),Iluminación,32.66,18.92
+127,Panel LED 60x60 36W 4000K (gama ECO),Iluminación,22.15,13.42
+128,Panel LED 60x60 36W 4000K (gama PRO),Iluminación,41.18,20.64
+129,Lámpara LED E27 9W 3000K (caja 10 ud),Iluminación,38.25,1.62
+130,Lámpara LED E27 9W 3000K (pack pro),Iluminación,5.17,2.75
+131,Lámpara LED E27 9W 3000K (gama ECO),Iluminación,3.51,1.95
+132,Lámpara LED E27 9W 3000K (gama PRO),Iluminación,6.52,3.0
+133,Lámpara LED GU10 7W 4000K (caja 10 ud),Iluminación,42.08,1.82
+134,Lámpara LED GU10 7W 4000K (pack pro),Iluminación,5.69,3.08
+135,Lámpara LED GU10 7W 4000K (gama ECO),Iluminación,3.86,2.18
+136,Lámpara LED GU10 7W 4000K (gama PRO),Iluminación,7.18,3.36
+137,Tubo LED T8 18W 1200mm 4000K (caja 10 ud),Iluminación,66.3,2.93
+138,Tubo LED T8 18W 1200mm 4000K (pack pro),Iluminación,8.97,4.95
+139,Tubo LED T8 18W 1200mm 4000K (gama ECO),Iluminación,6.08,3.51
+140,Tubo LED T8 18W 1200mm 4000K (gama PRO),Iluminación,11.31,5.4
+141,Pantalla estanca LED 2x18W IP65 (caja 10 ud),Iluminación,272.0,12.68
+142,Pantalla estanca LED 2x18W IP65 (pack pro),Iluminación,36.8,21.45
+143,Pantalla estanca LED 2x18W IP65 (gama ECO),Iluminación,24.96,15.21
+144,Pantalla estanca LED 2x18W IP65 (gama PRO),Iluminación,46.4,23.4
+145,Foco proyector LED 50W exterior (caja 10 ud),Iluminación,327.25,14.95
+146,Foco proyector LED 50W exterior (pack pro),Iluminación,44.27,25.3
+147,Foco proyector LED 50W exterior (gama ECO),Iluminación,30.03,17.94
+148,Foco proyector LED 50W exterior (gama PRO),Iluminación,55.82,27.6
+149,Tira LED 5m IP20 4000K + transformador (caja 10 ud),Iluminación,156.4,7.02
+150,Tira LED 5m IP20 4000K + transformador (pack pro),Iluminación,21.16,11.88
+151,Tira LED 5m IP20 4000K + transformador (gama ECO),Iluminación,14.35,8.42
+152,Tira LED 5m IP20 4000K + transformador (gama PRO),Iluminación,26.68,12.96
+153,Aplique pared exterior LED 12W IP54 (caja 10 ud),Iluminación,221.0,10.08
+154,Aplique pared exterior LED 12W IP54 (pack pro),Iluminación,29.9,17.05
+155,Aplique pared exterior LED 12W IP54 (gama ECO),Iluminación,20.28,12.09
+156,Aplique pared exterior LED 12W IP54 (gama PRO),Iluminación,37.7,18.6
+157,Driver LED 24V 60W regulable (caja 10 ud),Iluminación,187.0,8.78
+158,Driver LED 24V 60W regulable (pack pro),Iluminación,25.3,14.85
+159,Driver LED 24V 60W regulable (gama ECO),Iluminación,17.16,10.53
+160,Driver LED 24V 60W regulable (gama PRO),Iluminación,31.9,16.2
+161,Magnetotérmico 1P+N 16A curva C,Protección,9.8,5.9
+162,Magnetotérmico 2P 25A curva C,Protección,14.2,8.5
+163,Magnetotérmico 4P 40A curva C,Protección,38.5,23.5
+164,Diferencial 2P 25A 30mA,Protección,32.0,19.4
+165,Diferencial 4P 40A 30mA superinmunizado,Protección,95.0,58.0
+166,Limitador sobretensiones T2 4P,Protección,88.0,52.0
+167,IGA 2P 40A,Protección,18.4,11.2
+168,Contactor modular 25A 2NA,Protección,24.5,14.9
+169,Telerruptor 16A 1NA,Protección,19.0,11.5
+170,Reloj horario digital DIN,Protección,42.0,25.5
+171,Magnetotérmico 1P+N 16A curva C (caja 10 ud),Protección,83.3,3.84
+172,Magnetotérmico 1P+N 16A curva C (pack pro),Protección,11.27,6.49
+173,Magnetotérmico 1P+N 16A curva C (gama ECO),Protección,7.64,4.6
+174,Magnetotérmico 1P+N 16A curva C (gama PRO),Protección,14.21,7.08
+175,Magnetotérmico 2P 25A curva C (caja 10 ud),Protección,120.7,5.53
+176,Magnetotérmico 2P 25A curva C (pack pro),Protección,16.33,9.35
+177,Magnetotérmico 2P 25A curva C (gama ECO),Protección,11.08,6.63
+178,Magnetotérmico 2P 25A curva C (gama PRO),Protección,20.59,10.2
+179,Magnetotérmico 4P 40A curva C (caja 10 ud),Protección,327.25,15.28
+180,Magnetotérmico 4P 40A curva C (pack pro),Protección,44.27,25.85
+181,Magnetotérmico 4P 40A curva C (gama ECO),Protección,30.03,18.33
+182,Magnetotérmico 4P 40A curva C (gama PRO),Protección,55.82,28.2
+183,Diferencial 2P 25A 30mA (caja 10 ud),Protección,272.0,12.61
+184,Diferencial 2P 25A 30mA (pack pro),Protección,36.8,21.34
+185,Diferencial 2P 25A 30mA (gama ECO),Protección,24.96,15.13
+186,Diferencial 2P 25A 30mA (gama PRO),Protección,46.4,23.28
+187,Diferencial 4P 40A 30mA superinmunizado (caja 10 ud),Protección,807.5,37.7
+188,Diferencial 4P 40A 30mA superinmunizado (pack pro),Protección,109.25,63.8
+189,Diferencial 4P 40A 30mA superinmunizado (gama ECO),Protección,74.1,45.24
+190,Diferencial 4P 40A 30mA superinmunizado (gama PRO),Protección,137.75,69.6
+191,Limitador sobretensiones T2 4P (caja 10 ud),Protección,748.0,33.8
+192,Limitador sobretensiones T2 4P (pack pro),Protección,101.2,57.2
+193,Limitador sobretensiones T2 4P (gama ECO),Protección,68.64,40.56
+194,Limitador sobretensiones T2 4P (gama PRO),Protección,127.6,62.4
+195,IGA 2P 40A (caja 10 ud),Protección,156.4,7.28
+196,IGA 2P 40A (pack pro),Protección,21.16,12.32
+197,IGA 2P 40A (gama ECO),Protección,14.35,8.74
+198,IGA 2P 40A (gama PRO),Protección,26.68,13.44
+199,Contactor modular 25A 2NA (caja 10 ud),Protección,208.25,9.69
+200,Contactor modular 25A 2NA (pack pro),Protección,28.17,16.39

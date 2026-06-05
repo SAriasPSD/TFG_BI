@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Entornos
+.env
+.env.local
+
+# SQLite (artefactos temporales)
+*.db-shm
+*.db-wal
+*.db.backup
+
+# Backups locales
+_backup_pre_normalizacion/
+_legacy/
+
+# Logs
+logs/*.log
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Salidas locales (opcional, descomenta si no quieres subirlas)
+# bi_database.db
+# raw_data/

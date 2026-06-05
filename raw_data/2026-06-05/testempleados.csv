@@ -1,0 +1,9 @@
+id_empleado,nombre,departamento,salario,fecha_contratacion
+1,Ramón Castilla Vega,Dirección,42000.0,2021-02-01
+2,Javier Núñez Ortega,Dirección,42000.0,2021-02-01
+3,Lucía Castilla Romero,Dirección,36000.0,2025-12-01
+4,Marta Serrano Ibáñez,Administración,28500.0,2021-04-15
+5,David Quintana Soler,Comercial,31000.0,2022-03-07
+6,Ainhoa Pérez del Río,Comercial,30000.0,2023-09-04
+7,Mohamed El Idrissi,Almacén,24500.0,2021-06-01
+8,Cristian Vega Salgado,Almacén,23800.0,2024-01-22

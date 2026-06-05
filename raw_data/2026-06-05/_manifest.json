@@ -1,0 +1,44 @@
+[
+  {
+    "source_name": "clientes.csv",
+    "dest_name": "clientes.csv",
+    "sha256": "f8b77366c990bb0ba90f705996d368437b681f13bb9e789301f03426212eba2d",
+    "size_bytes": 8651,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  },
+  {
+    "source_name": "gastos.csv",
+    "dest_name": "gastos.csv",
+    "sha256": "3a0a2ddc9f30a4683911f0931af6ff3c6556b19d3851955509b158b5ec432d7f",
+    "size_bytes": 25694,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  },
+  {
+    "source_name": "productos.csv",
+    "dest_name": "productos.csv",
+    "sha256": "06d4cdfd1aa4f4aeb25138b85a27f273dff1d75d9f708fd13d67747b78ae5bea",
+    "size_bytes": 13096,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  },
+  {
+    "source_name": "survey_results.csv",
+    "dest_name": "survey_results.csv",
+    "sha256": "a8608873bec42fb9a725366f08cc6cbeea0ec43a0943fffd203d88cdee1e811e",
+    "size_bytes": 626,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  },
+  {
+    "source_name": "testempleados.csv",
+    "dest_name": "testempleados.csv",
+    "sha256": "e7b964857624b669f5bf4cb0a955868b128d0737da38b4f38a45cdc18d7d4ecc",
+    "size_bytes": 488,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  },
+  {
+    "source_name": "testventas.csv",
+    "dest_name": "testventas.csv",
+    "sha256": "dbba3e5aed1a7b46cf1dcfde18ef12e0eaae4fb958a73761f3abd64389c08113",
+    "size_bytes": 242420,
+    "ingested_at": "2026-06-05T17:31:22+00:00"
+  }
+]

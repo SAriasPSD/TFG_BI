@@ -1,0 +1,427 @@
+id_gasto,fecha,tipo_gasto,proveedor,importe
+1,2025-01-02,Mantenimiento furgonetas,Talleres Mecánicos Ortega,302.00
+2,2025-01-02,Logística y transporte,SEUR Negocios,469.02
+3,2025-01-03,Formación,Centro Formación Profesional Madrid,234.14
+4,2025-01-07,Mantenimiento furgonetas,Talleres Mecánicos Ortega,395.42
+5,2025-01-07,Telefonía e internet,Movistar Empresas,195.37
+6,2025-01-07,Combustible flota,Repsol Comercial,181.16
+7,2025-01-08,Logística y transporte,SEUR Negocios,355.71
+8,2025-01-09,Compras a proveedor,ABB Sistemas Industriales,13968.42
+9,2025-01-09,Dietas comerciales,Varios restaurantes,45.54
+10,2025-01-10,Asesoría / gestoría,Asesoría Fiscal Velázquez,524.63
+11,2025-01-13,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4533.32
+12,2025-01-13,Limpieza,Limpiezas Globales Madrid,342.88
+13,2025-01-13,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4654.74
+14,2025-01-14,Compras a proveedor,ABB Sistemas Industriales,7705.69
+15,2025-01-14,Dietas comerciales,Varios restaurantes,40.11
+16,2025-01-14,Logística y transporte,SEUR Negocios,404.21
+17,2025-01-15,Compras a proveedor,ABB Sistemas Industriales,8531.54
+18,2025-01-15,Compras a proveedor,Legrand Group España S.L.,12003.69
+19,2025-01-17,Logística y transporte,SEUR Negocios,350.11
+20,2025-01-17,Limpieza,Limpiezas Globales Madrid,287.85
+21,2025-01-17,Dietas comerciales,Varios restaurantes,40.58
+22,2025-01-20,Combustible flota,Repsol Comercial,170.30
+23,2025-01-20,Combustible flota,Repsol Comercial,167.35
+24,2025-01-20,Logística y transporte,SEUR Negocios,393.17
+25,2025-01-20,Telefonía e internet,Movistar Empresas,232.66
+26,2025-01-21,Dietas comerciales,Varios restaurantes,49.09
+27,2025-01-22,Combustible flota,Repsol Comercial,159.74
+28,2025-01-23,Combustible flota,Repsol Comercial,188.36
+29,2025-01-24,Logística y transporte,SEUR Negocios,356.84
+30,2025-01-27,Compras a proveedor,ABB Sistemas Industriales,5003.12
+31,2025-01-27,Logística y transporte,SEUR Negocios,455.54
+32,2025-01-28,Telefonía e internet,Movistar Empresas,208.84
+33,2025-02-03,Combustible flota,Repsol Comercial,194.92
+34,2025-02-03,Publicidad y marketing,Google Ads,285.38
+35,2025-02-03,Logística y transporte,SEUR Negocios,373.99
+36,2025-02-03,Logística y transporte,SEUR Negocios,416.76
+37,2025-02-03,Dietas comerciales,Varios restaurantes,42.30
+38,2025-02-05,Compras a proveedor,General Cable,5496.03
+39,2025-02-05,Compras a proveedor,Jung Ibérica,3976.16
+40,2025-02-05,Material oficina,Lyreco España,86.46
+41,2025-02-05,Logística y transporte,SEUR Negocios,451.42
+42,2025-02-07,Publicidad y marketing,Google Ads,286.80
+43,2025-02-07,Material oficina,Lyreco España,84.49
+44,2025-02-07,Compras a proveedor,BJC,4811.94
+45,2025-02-07,Combustible flota,Repsol Comercial,196.14
+46,2025-02-10,Dietas comerciales,Varios restaurantes,50.46
+47,2025-02-10,Compras a proveedor,Schneider Electric España S.A.,12799.06
+48,2025-02-10,Combustible flota,Repsol Comercial,204.32
+49,2025-02-10,Compras a proveedor,Simon S.A.,9087.83
+50,2025-02-11,Logística y transporte,SEUR Negocios,435.13
+51,2025-02-11,Combustible flota,Repsol Comercial,197.69
+52,2025-02-11,Combustible flota,Repsol Comercial,168.86
+53,2025-02-11,Compras a proveedor,Prysmian Group,6506.64
+54,2025-02-12,Compras a proveedor,Legrand Group España S.L.,14753.72
+55,2025-02-12,Combustible flota,Repsol Comercial,202.88
+56,2025-02-12,Logística y transporte,SEUR Negocios,420.47
+57,2025-02-12,Dietas comerciales,Varios restaurantes,44.02
+58,2025-02-13,Asesoría / gestoría,Asesoría Fiscal Velázquez,502.24
+59,2025-02-14,Dietas comerciales,Varios restaurantes,38.99
+60,2025-02-14,Dietas comerciales,Varios restaurantes,38.55
+61,2025-02-14,Asesoría / gestoría,Asesoría Fiscal Velázquez,612.62
+62,2025-02-14,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4172.68
+63,2025-02-14,Formación,Centro Formación Profesional Madrid,361.08
+64,2025-02-17,Material oficina,Lyreco España,86.98
+65,2025-02-17,Limpieza,Limpiezas Globales Madrid,295.50
+66,2025-02-18,Logística y transporte,SEUR Negocios,349.17
+67,2025-02-18,Dietas comerciales,Varios restaurantes,50.78
+68,2025-02-19,Suministro eléctrico,Iberdrola Clientes,338.82
+69,2025-02-20,Combustible flota,Repsol Comercial,156.43
+70,2025-02-21,Asesoría / gestoría,Asesoría Fiscal Velázquez,574.57
+71,2025-02-21,Seguros (RC y flota),Mapfre Empresas,677.49
+72,2025-02-21,Telefonía e internet,Movistar Empresas,192.54
+73,2025-02-21,Combustible flota,Repsol Comercial,189.75
+74,2025-02-21,Limpieza,Limpiezas Globales Madrid,315.78
+75,2025-02-24,Dietas comerciales,Varios restaurantes,49.35
+76,2025-02-24,Material oficina,Lyreco España,84.56
+77,2025-02-25,Dietas comerciales,Varios restaurantes,50.82
+78,2025-02-26,Dietas comerciales,Varios restaurantes,46.09
+79,2025-02-26,Logística y transporte,SEUR Negocios,444.88
+80,2025-02-26,Material oficina,Lyreco España,90.04
+81,2025-02-26,Compras a proveedor,Schneider Electric España S.A.,12983.81
+82,2025-02-26,Logística y transporte,SEUR Negocios,437.89
+83,2025-02-27,Publicidad y marketing,Google Ads,308.70
+84,2025-02-27,Combustible flota,Repsol Comercial,159.11
+85,2025-02-28,Compras a proveedor,Legrand Group España S.L.,15182.19
+86,2025-03-03,Publicidad y marketing,Google Ads,268.73
+87,2025-03-03,Compras a proveedor,ABB Sistemas Industriales,10748.34
+88,2025-03-03,Compras a proveedor,Schneider Electric España S.A.,6557.21
+89,2025-03-03,Dietas comerciales,Varios restaurantes,44.24
+90,2025-03-04,Compras a proveedor,BJC,8280.33
+91,2025-03-04,Dietas comerciales,Varios restaurantes,39.38
+92,2025-03-04,Seguros (RC y flota),Mapfre Empresas,770.29
+93,2025-03-07,Combustible flota,Repsol Comercial,198.61
+94,2025-03-07,Logística y transporte,SEUR Negocios,379.41
+95,2025-03-10,Dietas comerciales,Varios restaurantes,46.89
+96,2025-03-11,Mantenimiento furgonetas,Talleres Mecánicos Ortega,356.03
+97,2025-03-11,"Software (ERP, ofimática)",Holded,135.98
+98,2025-03-12,Limpieza,Limpiezas Globales Madrid,318.09
+99,2025-03-12,Combustible flota,Repsol Comercial,186.45
+100,2025-03-14,Combustible flota,Repsol Comercial,173.68
+101,2025-03-17,Dietas comerciales,Varios restaurantes,42.09
+102,2025-03-17,Compras a proveedor,Simon S.A.,10034.59
+103,2025-03-17,Mantenimiento furgonetas,Talleres Mecánicos Ortega,311.03
+104,2025-03-18,Dietas comerciales,Varios restaurantes,42.81
+105,2025-03-19,Asesoría / gestoría,Asesoría Fiscal Velázquez,659.20
+106,2025-03-21,Compras a proveedor,Legrand Group España S.L.,12672.72
+107,2025-03-21,Dietas comerciales,Varios restaurantes,47.23
+108,2025-03-21,Combustible flota,Repsol Comercial,186.76
+109,2025-03-24,Combustible flota,Repsol Comercial,199.67
+110,2025-03-24,Material oficina,Lyreco España,96.24
+111,2025-03-24,Asesoría / gestoría,Asesoría Fiscal Velázquez,569.48
+112,2025-03-24,Suministro eléctrico,Iberdrola Clientes,331.31
+113,2025-03-24,Compras a proveedor,Legrand Group España S.L.,4775.16
+114,2025-03-25,Dietas comerciales,Varios restaurantes,39.87
+115,2025-03-27,Combustible flota,Repsol Comercial,198.04
+116,2025-03-27,Dietas comerciales,Varios restaurantes,40.80
+117,2025-03-27,Logística y transporte,SEUR Negocios,456.57
+118,2025-03-27,Material oficina,Lyreco España,99.14
+119,2025-03-28,Compras a proveedor,General Cable,9719.46
+120,2025-03-28,Formación,Centro Formación Profesional Madrid,438.18
+121,2025-04-01,Logística y transporte,SEUR Negocios,350.64
+122,2025-04-02,Dietas comerciales,Varios restaurantes,50.65
+123,2025-04-02,Logística y transporte,SEUR Negocios,405.32
+124,2025-04-04,Logística y transporte,SEUR Negocios,403.77
+125,2025-04-04,Combustible flota,Repsol Comercial,164.70
+126,2025-04-07,"Software (ERP, ofimática)",Holded,142.02
+127,2025-04-07,Compras a proveedor,Simon S.A.,3840.57
+128,2025-04-07,Dietas comerciales,Varios restaurantes,44.66
+129,2025-04-08,Dietas comerciales,Varios restaurantes,49.47
+130,2025-04-11,Logística y transporte,SEUR Negocios,358.30
+131,2025-04-11,Combustible flota,Repsol Comercial,181.61
+132,2025-04-11,Combustible flota,Repsol Comercial,155.80
+133,2025-04-14,Suministro eléctrico,Iberdrola Clientes,394.07
+134,2025-04-14,Material oficina,Lyreco España,93.55
+135,2025-04-15,Asesoría / gestoría,Asesoría Fiscal Velázquez,629.97
+136,2025-04-16,Compras a proveedor,Schneider Electric España S.A.,11258.01
+137,2025-04-16,Combustible flota,Repsol Comercial,174.69
+138,2025-04-21,Dietas comerciales,Varios restaurantes,51.52
+139,2025-04-21,Logística y transporte,SEUR Negocios,398.02
+140,2025-04-21,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4010.12
+141,2025-04-21,Combustible flota,Repsol Comercial,204.39
+142,2025-04-22,Logística y transporte,SEUR Negocios,447.35
+143,2025-04-22,Telefonía e internet,Movistar Empresas,242.56
+144,2025-04-23,Dietas comerciales,Varios restaurantes,43.75
+145,2025-04-23,Compras a proveedor,Prysmian Group,11341.44
+146,2025-04-23,Compras a proveedor,Prysmian Group,4925.62
+147,2025-04-28,Dietas comerciales,Varios restaurantes,39.77
+148,2025-04-28,Combustible flota,Repsol Comercial,175.65
+149,2025-04-28,Combustible flota,Repsol Comercial,203.79
+150,2025-05-02,Combustible flota,Repsol Comercial,188.83
+151,2025-05-02,Compras a proveedor,Legrand Group España S.L.,10528.89
+152,2025-05-02,Publicidad y marketing,Google Ads,248.21
+153,2025-05-06,Dietas comerciales,Varios restaurantes,50.18
+154,2025-05-07,Compras a proveedor,Jung Ibérica,14528.51
+155,2025-05-08,"Software (ERP, ofimática)",Holded,147.23
+156,2025-05-08,Combustible flota,Repsol Comercial,153.41
+157,2025-05-09,Combustible flota,Repsol Comercial,162.86
+158,2025-05-09,"Software (ERP, ofimática)",Holded,126.80
+159,2025-05-09,Compras a proveedor,Simon S.A.,14378.28
+160,2025-05-09,Dietas comerciales,Varios restaurantes,45.47
+161,2025-05-12,Logística y transporte,SEUR Negocios,425.60
+162,2025-05-12,Mantenimiento furgonetas,Talleres Mecánicos Ortega,364.61
+163,2025-05-13,Dietas comerciales,Varios restaurantes,44.72
+164,2025-05-15,Logística y transporte,SEUR Negocios,401.90
+165,2025-05-15,Dietas comerciales,Varios restaurantes,45.16
+166,2025-05-16,Logística y transporte,SEUR Negocios,352.15
+167,2025-05-16,Limpieza,Limpiezas Globales Madrid,287.37
+168,2025-05-19,Dietas comerciales,Varios restaurantes,43.65
+169,2025-05-19,Combustible flota,Repsol Comercial,162.50
+170,2025-05-19,Mantenimiento furgonetas,Talleres Mecánicos Ortega,363.88
+171,2025-05-19,"Software (ERP, ofimática)",Holded,142.12
+172,2025-05-20,Logística y transporte,SEUR Negocios,356.48
+173,2025-05-20,Dietas comerciales,Varios restaurantes,44.05
+174,2025-05-21,Telefonía e internet,Movistar Empresas,195.58
+175,2025-05-21,Material oficina,Lyreco España,92.53
+176,2025-05-21,Combustible flota,Repsol Comercial,186.65
+177,2025-05-22,Dietas comerciales,Varios restaurantes,45.11
+178,2025-05-26,Logística y transporte,SEUR Negocios,464.51
+179,2025-05-26,Compras a proveedor,Legrand Group España S.L.,5922.95
+180,2025-05-26,Combustible flota,Repsol Comercial,174.13
+181,2025-05-26,Combustible flota,Repsol Comercial,155.04
+182,2025-05-27,Dietas comerciales,Varios restaurantes,46.48
+183,2025-05-28,Mantenimiento furgonetas,Talleres Mecánicos Ortega,315.10
+184,2025-05-28,Material oficina,Lyreco España,95.56
+185,2025-06-02,Suministro eléctrico,Iberdrola Clientes,411.61
+186,2025-06-03,Material oficina,Lyreco España,86.69
+187,2025-06-05,Compras a proveedor,Legrand Group España S.L.,10496.25
+188,2025-06-06,Combustible flota,Repsol Comercial,181.78
+189,2025-06-06,Compras a proveedor,Simon S.A.,10985.38
+190,2025-06-06,Combustible flota,Repsol Comercial,174.30
+191,2025-06-09,Publicidad y marketing,Google Ads,304.59
+192,2025-06-09,Compras a proveedor,BJC,12440.97
+193,2025-06-09,Dietas comerciales,Varios restaurantes,48.38
+194,2025-06-09,Limpieza,Limpiezas Globales Madrid,343.70
+195,2025-06-10,Material oficina,Lyreco España,86.71
+196,2025-06-11,Material oficina,Lyreco España,94.45
+197,2025-06-12,Logística y transporte,SEUR Negocios,383.56
+198,2025-06-13,Combustible flota,Repsol Comercial,161.79
+199,2025-06-13,Combustible flota,Repsol Comercial,161.88
+200,2025-06-13,Combustible flota,Repsol Comercial,162.05
+201,2025-06-13,Compras a proveedor,Schneider Electric España S.A.,9920.96
+202,2025-06-13,Dietas comerciales,Varios restaurantes,40.72
+203,2025-06-16,Telefonía e internet,Movistar Empresas,228.32
+204,2025-06-16,Formación,Centro Formación Profesional Madrid,180.81
+205,2025-06-16,Logística y transporte,SEUR Negocios,361.71
+206,2025-06-17,Dietas comerciales,Varios restaurantes,45.18
+207,2025-06-17,Combustible flota,Repsol Comercial,184.15
+208,2025-06-17,Logística y transporte,SEUR Negocios,465.83
+209,2025-06-18,Dietas comerciales,Varios restaurantes,45.15
+210,2025-06-18,Limpieza,Limpiezas Globales Madrid,332.26
+211,2025-06-19,Dietas comerciales,Varios restaurantes,48.51
+212,2025-06-23,Dietas comerciales,Varios restaurantes,47.72
+213,2025-06-23,Seguros (RC y flota),Mapfre Empresas,796.44
+214,2025-06-24,Mantenimiento furgonetas,Talleres Mecánicos Ortega,391.28
+215,2025-06-24,Compras a proveedor,Jung Ibérica,13391.79
+216,2025-06-24,Dietas comerciales,Varios restaurantes,43.34
+217,2025-06-24,Combustible flota,Repsol Comercial,206.43
+218,2025-06-25,Combustible flota,Repsol Comercial,206.70
+219,2025-06-26,Mantenimiento furgonetas,Talleres Mecánicos Ortega,388.51
+220,2025-06-27,Compras a proveedor,Schneider Electric España S.A.,10259.51
+221,2025-06-27,Mantenimiento furgonetas,Talleres Mecánicos Ortega,378.66
+222,2025-07-01,Dietas comerciales,Varios restaurantes,42.86
+223,2025-07-02,Compras a proveedor,Schneider Electric España S.A.,5803.74
+224,2025-07-03,Dietas comerciales,Varios restaurantes,48.57
+225,2025-07-04,Publicidad y marketing,Google Ads,259.41
+226,2025-07-04,Dietas comerciales,Varios restaurantes,40.41
+227,2025-07-04,Compras a proveedor,Schneider Electric España S.A.,13395.90
+228,2025-07-07,Logística y transporte,SEUR Negocios,362.55
+229,2025-07-07,Logística y transporte,SEUR Negocios,391.42
+230,2025-07-07,Combustible flota,Repsol Comercial,160.58
+231,2025-07-11,Dietas comerciales,Varios restaurantes,48.78
+232,2025-07-11,Combustible flota,Repsol Comercial,172.75
+233,2025-07-14,Compras a proveedor,ABB Sistemas Industriales,4941.08
+234,2025-07-14,Publicidad y marketing,Google Ads,298.96
+235,2025-07-14,Logística y transporte,SEUR Negocios,400.84
+236,2025-07-14,Mantenimiento furgonetas,Talleres Mecánicos Ortega,303.63
+237,2025-07-14,Logística y transporte,SEUR Negocios,449.75
+238,2025-07-16,Combustible flota,Repsol Comercial,163.58
+239,2025-07-16,Logística y transporte,SEUR Negocios,417.92
+240,2025-07-16,Dietas comerciales,Varios restaurantes,42.57
+241,2025-07-18,Material oficina,Lyreco España,101.79
+242,2025-07-18,Dietas comerciales,Varios restaurantes,41.61
+243,2025-07-18,Alquiler nave,Inmobiliaria Coslada Centro S.L.,3750.97
+244,2025-07-18,Combustible flota,Repsol Comercial,161.10
+245,2025-07-18,Dietas comerciales,Varios restaurantes,50.98
+246,2025-07-22,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4738.15
+247,2025-07-22,Suministro eléctrico,Iberdrola Clientes,422.57
+248,2025-07-23,Logística y transporte,SEUR Negocios,401.33
+249,2025-07-24,Telefonía e internet,Movistar Empresas,226.48
+250,2025-07-24,Combustible flota,Repsol Comercial,186.46
+251,2025-07-25,Publicidad y marketing,Google Ads,299.23
+252,2025-07-28,Combustible flota,Repsol Comercial,183.17
+253,2025-08-01,Combustible flota,Repsol Comercial,167.67
+254,2025-08-01,Dietas comerciales,Varios restaurantes,48.12
+255,2025-08-01,Dietas comerciales,Varios restaurantes,45.21
+256,2025-08-04,Logística y transporte,SEUR Negocios,372.54
+257,2025-08-05,Dietas comerciales,Varios restaurantes,41.79
+258,2025-08-05,Limpieza,Limpiezas Globales Madrid,308.38
+259,2025-08-06,Logística y transporte,SEUR Negocios,400.63
+260,2025-08-06,Combustible flota,Repsol Comercial,202.35
+261,2025-08-08,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4704.39
+262,2025-08-08,Logística y transporte,SEUR Negocios,451.61
+263,2025-08-11,Logística y transporte,SEUR Negocios,373.04
+264,2025-08-11,Publicidad y marketing,Google Ads,329.37
+265,2025-08-13,Limpieza,Limpiezas Globales Madrid,321.79
+266,2025-08-18,Dietas comerciales,Varios restaurantes,45.96
+267,2025-08-18,Mantenimiento furgonetas,Talleres Mecánicos Ortega,343.93
+268,2025-08-18,Dietas comerciales,Varios restaurantes,46.92
+269,2025-08-19,Logística y transporte,SEUR Negocios,431.78
+270,2025-08-20,"Software (ERP, ofimática)",Holded,138.40
+271,2025-08-20,Combustible flota,Repsol Comercial,179.15
+272,2025-08-20,Combustible flota,Repsol Comercial,181.74
+273,2025-08-21,Compras a proveedor,General Cable,12642.12
+274,2025-08-21,Publicidad y marketing,Google Ads,265.96
+275,2025-08-22,Publicidad y marketing,Google Ads,287.16
+276,2025-08-22,Publicidad y marketing,Google Ads,256.96
+277,2025-08-22,Mantenimiento furgonetas,Talleres Mecánicos Ortega,332.98
+278,2025-08-25,Combustible flota,Repsol Comercial,155.06
+279,2025-08-25,"Software (ERP, ofimática)",Holded,135.64
+280,2025-08-25,Compras a proveedor,ABB Sistemas Industriales,5949.42
+281,2025-08-25,Combustible flota,Repsol Comercial,189.73
+282,2025-08-26,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4455.55
+283,2025-08-28,Material oficina,Lyreco España,100.43
+284,2025-08-28,Combustible flota,Repsol Comercial,170.14
+285,2025-09-01,Combustible flota,Repsol Comercial,174.52
+286,2025-09-04,Combustible flota,Repsol Comercial,183.24
+287,2025-09-04,Combustible flota,Repsol Comercial,190.59
+288,2025-09-05,Dietas comerciales,Varios restaurantes,44.51
+289,2025-09-05,Dietas comerciales,Varios restaurantes,38.25
+290,2025-09-08,Material oficina,Lyreco España,98.80
+291,2025-09-08,"Software (ERP, ofimática)",Holded,122.99
+292,2025-09-08,Logística y transporte,SEUR Negocios,450.68
+293,2025-09-10,Suministro eléctrico,Iberdrola Clientes,412.30
+294,2025-09-11,Compras a proveedor,Niessen ABB,7763.62
+295,2025-09-12,Dietas comerciales,Varios restaurantes,44.16
+296,2025-09-12,Combustible flota,Repsol Comercial,177.88
+297,2025-09-15,Mantenimiento furgonetas,Talleres Mecánicos Ortega,380.69
+298,2025-09-15,Dietas comerciales,Varios restaurantes,46.38
+299,2025-09-15,Telefonía e internet,Movistar Empresas,250.52
+300,2025-09-15,Suministro eléctrico,Iberdrola Clientes,429.82
+301,2025-09-16,Dietas comerciales,Varios restaurantes,47.35
+302,2025-09-16,Compras a proveedor,BJC,9571.63
+303,2025-09-16,Combustible flota,Repsol Comercial,191.80
+304,2025-09-16,Combustible flota,Repsol Comercial,183.32
+305,2025-09-17,Dietas comerciales,Varios restaurantes,46.70
+306,2025-09-17,Compras a proveedor,Simon S.A.,4954.95
+307,2025-09-18,Combustible flota,Repsol Comercial,199.25
+308,2025-09-18,"Software (ERP, ofimática)",Holded,116.11
+309,2025-09-19,Combustible flota,Repsol Comercial,203.46
+310,2025-09-19,Formación,Centro Formación Profesional Madrid,232.30
+311,2025-09-22,Logística y transporte,SEUR Negocios,392.21
+312,2025-09-24,Material oficina,Lyreco España,100.81
+313,2025-09-24,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4372.18
+314,2025-09-25,Alquiler nave,Inmobiliaria Coslada Centro S.L.,4587.58
+315,2025-09-25,Publicidad y marketing,Google Ads,328.41
+316,2025-09-25,Dietas comerciales,Varios restaurantes,46.14
+317,2025-09-25,Suministro eléctrico,Iberdrola Clientes,400.73
+318,2025-09-26,Dietas comerciales,Varios restaurantes,39.38
+319,2025-09-29,Dietas comerciales,Varios restaurantes,40.57
+320,2025-09-29,Compras a proveedor,BJC,7556.82
+321,2025-10-01,Logística y transporte,SEUR Negocios,455.32
+322,2025-10-01,Compras a proveedor,Jung Ibérica,6115.59
+323,2025-10-02,Suministro eléctrico,Iberdrola Clientes,386.56
+324,2025-10-02,Limpieza,Limpiezas Globales Madrid,303.24
+325,2025-10-03,Dietas comerciales,Varios restaurantes,42.29
+326,2025-10-03,Asesoría / gestoría,Asesoría Fiscal Velázquez,581.90
+327,2025-10-03,Dietas comerciales,Varios restaurantes,44.04
+328,2025-10-03,Mantenimiento furgonetas,Talleres Mecánicos Ortega,399.10
+329,2025-10-06,Combustible flota,Repsol Comercial,174.80
+330,2025-10-07,Seguros (RC y flota),Mapfre Empresas,772.05
+331,2025-10-07,Compras a proveedor,Jung Ibérica,7925.37
+332,2025-10-07,Compras a proveedor,Prysmian Group,15235.35
+333,2025-10-08,Combustible flota,Repsol Comercial,199.89
+334,2025-10-09,Dietas comerciales,Varios restaurantes,48.93
+335,2025-10-10,Publicidad y marketing,Google Ads,302.75
+336,2025-10-10,Combustible flota,Repsol Comercial,163.03
+337,2025-10-10,"Software (ERP, ofimática)",Holded,120.68
+338,2025-10-10,Telefonía e internet,Movistar Empresas,242.84
+339,2025-10-13,Dietas comerciales,Varios restaurantes,41.35
+340,2025-10-13,Suministro eléctrico,Iberdrola Clientes,433.46
+341,2025-10-13,Material oficina,Lyreco España,91.75
+342,2025-10-14,Dietas comerciales,Varios restaurantes,47.73
+343,2025-10-14,Compras a proveedor,BJC,4383.51
+344,2025-10-15,Dietas comerciales,Varios restaurantes,49.14
+345,2025-10-15,Combustible flota,Repsol Comercial,167.84
+346,2025-10-17,Publicidad y marketing,Google Ads,249.80
+347,2025-10-17,Telefonía e internet,Movistar Empresas,223.53
+348,2025-10-20,Combustible flota,Repsol Comercial,202.43
+349,2025-10-20,Dietas comerciales,Varios restaurantes,50.56
+350,2025-10-20,Dietas comerciales,Varios restaurantes,45.17
+351,2025-10-21,Material oficina,Lyreco España,105.78
+352,2025-10-21,Dietas comerciales,Varios restaurantes,49.25
+353,2025-10-22,Dietas comerciales,Varios restaurantes,43.97
+354,2025-10-23,Material oficina,Lyreco España,94.73
+355,2025-10-24,Combustible flota,Repsol Comercial,198.09
+356,2025-10-27,Dietas comerciales,Varios restaurantes,49.85
+357,2025-10-27,Dietas comerciales,Varios restaurantes,48.76
+358,2025-10-27,Publicidad y marketing,Google Ads,289.73
+359,2025-10-27,Compras a proveedor,Simon S.A.,14248.69
+360,2025-11-03,Dietas comerciales,Varios restaurantes,41.86
+361,2025-11-03,Dietas comerciales,Varios restaurantes,50.04
+362,2025-11-03,Dietas comerciales,Varios restaurantes,49.44
+363,2025-11-03,Dietas comerciales,Varios restaurantes,50.86
+364,2025-11-03,Compras a proveedor,Prysmian Group,4702.82
+365,2025-11-03,Formación,Centro Formación Profesional Madrid,228.63
+366,2025-11-04,Material oficina,Lyreco España,88.84
+367,2025-11-05,Compras a proveedor,Schneider Electric España S.A.,4770.47
+368,2025-11-05,Dietas comerciales,Varios restaurantes,38.61
+369,2025-11-06,Combustible flota,Repsol Comercial,154.42
+370,2025-11-06,Alquiler nave,Inmobiliaria Coslada Centro S.L.,3678.60
+371,2025-11-10,Publicidad y marketing,Google Ads,297.44
+372,2025-11-10,Suministro eléctrico,Iberdrola Clientes,369.16
+373,2025-11-10,Dietas comerciales,Varios restaurantes,39.53
+374,2025-11-10,Material oficina,Lyreco España,98.54
+375,2025-11-12,Combustible flota,Repsol Comercial,158.52
+376,2025-11-13,Compras a proveedor,Niessen ABB,5073.27
+377,2025-11-14,Dietas comerciales,Varios restaurantes,41.97
+378,2025-11-14,Combustible flota,Repsol Comercial,183.74
+379,2025-11-14,Logística y transporte,SEUR Negocios,393.83
+380,2025-11-17,Combustible flota,Repsol Comercial,181.02
+381,2025-11-17,Combustible flota,Repsol Comercial,197.51
+382,2025-11-18,Combustible flota,Repsol Comercial,192.93
+383,2025-11-18,Combustible flota,Repsol Comercial,170.19
+384,2025-11-18,Asesoría / gestoría,Asesoría Fiscal Velázquez,534.95
+385,2025-11-19,Asesoría / gestoría,Asesoría Fiscal Velázquez,661.19
+386,2025-11-19,Compras a proveedor,BJC,4505.86
+387,2025-11-19,Dietas comerciales,Varios restaurantes,46.28
+388,2025-11-21,Logística y transporte,SEUR Negocios,349.43
+389,2025-11-21,Combustible flota,Repsol Comercial,205.56
+390,2025-11-21,Dietas comerciales,Varios restaurantes,46.91
+391,2025-11-24,Asesoría / gestoría,Asesoría Fiscal Velázquez,571.92
+392,2025-11-24,Compras a proveedor,Niessen ABB,12443.43
+393,2025-11-25,Suministro eléctrico,Iberdrola Clientes,429.83
+394,2025-11-26,Material oficina,Lyreco España,93.32
+395,2025-11-27,Alquiler nave,Inmobiliaria Coslada Centro S.L.,3785.38
+396,2025-11-28,Compras a proveedor,Niessen ABB,5694.93
+397,2025-11-28,Dietas comerciales,Varios restaurantes,44.69
+398,2025-12-01,Dietas comerciales,Varios restaurantes,50.54
+399,2025-12-01,Material oficina,Lyreco España,84.45
+400,2025-12-03,Publicidad y marketing,Google Ads,274.05
+401,2025-12-09,Asesoría / gestoría,Asesoría Fiscal Velázquez,654.09
+402,2025-12-09,"Software (ERP, ofimática)",Holded,141.28
+403,2025-12-09,Dietas comerciales,Varios restaurantes,43.08
+404,2025-12-09,Publicidad y marketing,Google Ads,296.45
+405,2025-12-09,Telefonía e internet,Movistar Empresas,220.49
+406,2025-12-10,Publicidad y marketing,Google Ads,255.38
+407,2025-12-11,Combustible flota,Repsol Comercial,199.03
+408,2025-12-11,Combustible flota,Repsol Comercial,184.43
+409,2025-12-15,Mantenimiento furgonetas,Talleres Mecánicos Ortega,400.97
+410,2025-12-17,Dietas comerciales,Varios restaurantes,41.33
+411,2025-12-18,Dietas comerciales,Varios restaurantes,45.79
+412,2025-12-18,Limpieza,Limpiezas Globales Madrid,316.47
+413,2025-12-19,Compras a proveedor,BJC,13199.57
+414,2025-12-19,Compras a proveedor,Prysmian Group,11301.70
+415,2025-12-19,Mantenimiento furgonetas,Talleres Mecánicos Ortega,341.81
+416,2025-12-19,Compras a proveedor,ABB Sistemas Industriales,3671.80
+417,2025-12-22,Compras a proveedor,ABB Sistemas Industriales,4779.61
+418,2025-12-23,Dietas comerciales,Varios restaurantes,51.31
+419,2025-12-23,Logística y transporte,SEUR Negocios,455.07
+420,2025-12-23,"Software (ERP, ofimática)",Holded,144.92
+421,2025-12-29,Logística y transporte,SEUR Negocios,399.25
+422,2025-12-29,Mantenimiento furgonetas,Talleres Mecánicos Ortega,361.93
+423,2025-12-29,Compras a proveedor,Prysmian Group,5045.48
+424,2025-12-29,Combustible flota,Repsol Comercial,204.33
+425,2025-12-29,Logística y transporte,SEUR Negocios,406.93
+426,2025-12-29,Publicidad y marketing,Google Ads,308.05
